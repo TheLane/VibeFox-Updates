@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 18,
-  "versionName": "0.6.2",
+  "versionCode": 19,
+  "versionName": "0.7.0",
   "changes": [
-    "Системный бот @Stickers: создание и управление собственными наборами стикеров.",
-    "Общий набор можно открыть по ссылке и добавить себе; доступом управляет создатель.",
-    "Поддержка ссылок на стикерпаки в приложении."
+    "Пользовательские боты: BotFather, команды, кнопки и управление токенами",
+    "Группы по приглашению или открытые, без обязательного выбора участников",
+    "Исчезающий разделитель непрочитанных и кадрирование аватарок"
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.6.2/VibeFox-0.6.2.apk",
-  "sha256": "1bf8e0330a0d247f462b13926c402c70246dda1ac6a1037631599ac2395a194a"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.0/VibeFox-0.7.0.apk",
+  "sha256": "cba16fedf3d64dae65f58f00a6121b44762b3e5666bd3b256e0a3a14caf261f8"
 }
