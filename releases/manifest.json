@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 13,
-  "versionName": "0.4.1",
+  "versionCode": 14,
+  "versionName": "0.4.2",
   "changes": [
-    "Исправлены поворот и пропорции предпросмотра видеокружков; увеличен круг записи."
+    "Официальные системные объявления и жалобы с явным согласием на передачу текста.",
+    "История чата загружается порциями по 50 сообщений."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.4.1/VibeFox-0.4.1.apk",
-  "sha256": "e9213316ca87143bfe59244a7daddd8158da81b8c172e8157c6d1470f98b1503"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.4.2/VibeFox-0.4.2.apk",
+  "sha256": "88fffa8a6ddc11ecf0e3f4848378ae66fa9beb4be14f93271d81c53e471803f8"
 }
