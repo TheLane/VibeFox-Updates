@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 16,
-  "versionName": "0.6.0",
+  "versionCode": 17,
+  "versionName": "0.6.1",
   "changes": [
-    "Стикеры, наборы, поиск, недавно использованные и избранное.",
-    "Анимированные Noto Emoji для отдельных эмодзи; в тексте эмодзи остаются обычными.",
-    "Офлайн-отправка стикеров из известного каталога и кэширование."
+    "Подсказки стикеров из разных наборов при наборе сообщения, с русскими фразами и эмодзи.",
+    "Асинхронная загрузка видимых превью и постоянный ограниченный кэш на устройстве.",
+    "Сохранение других черновиков при отправке подсказанного стикера."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.6.0/VibeFox-0.6.0.apk",
-  "sha256": "ccdfd0f504566e7f6aed463ae024a3281824d7a86d438c7c07753c85c353d327"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.6.1/VibeFox-0.6.1.apk",
+  "sha256": "e4b2db86574f175eae895e39f1d209ec9a66e3f0f854afabd6905b1928ce0bfc"
 }
