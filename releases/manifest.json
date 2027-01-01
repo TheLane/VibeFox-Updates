@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 11,
-  "versionName": "0.3.5",
+  "versionCode": 12,
+  "versionName": "0.4.0",
   "changes": [
-    "Нормализация ориентации видео камеры и сохранение звонка при повороте.",
-    "Диагностика задержки и маршрута WebRTC."
+    "Профили, аватары, статус онлайн, группы и управление участниками.",
+    "Фото, видео, галерея и видеокружки с предпросмотром.",
+    "Закрепление, архив, поиск и отключение уведомлений.",
+    "Кеш сообщений и медиа, инкрементальная синхронизация, 48 часов на правки.",
+    "История аудио- и видеозвонков."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.5/VibeFox-0.3.5.apk",
-  "sha256": "dd9f2111acc61e3d4f306ca595e5814fbf12f2476c8f3de8a90576fd7dfee805"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.4.0/VibeFox-0.4.0.apk",
+  "sha256": "3d5dec856558ee361f4d5792d3f0219b537f1e793ab5be556c618f401b6546b3"
 }
