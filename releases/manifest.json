@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 10,
-  "versionName": "0.3.4",
+  "versionCode": 11,
+  "versionName": "0.3.5",
   "changes": [
-    "Видеозвонок доступен без камеры. Приём видео сохраняется, камеру можно включить отдельно.",
-    "Сворачивание и восстановление звонка без разрыва соединения."
+    "Нормализация ориентации видео камеры и сохранение звонка при повороте.",
+    "Диагностика задержки и маршрута WebRTC."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.4/VibeFox-0.3.4.apk",
-  "sha256": "f6ac906061e7d76057b2cf474a01c3ae78217029e6e725cf35ce266b0d818414"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.5/VibeFox-0.3.5.apk",
+  "sha256": "dd9f2111acc61e3d4f306ca595e5814fbf12f2476c8f3de8a90576fd7dfee805"
 }
