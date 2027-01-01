@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 14,
-  "versionName": "0.4.2",
+  "versionCode": 15,
+  "versionName": "0.5.0",
   "changes": [
-    "Официальные системные объявления и жалобы с явным согласием на передачу текста.",
-    "История чата загружается порциями по 50 сообщений."
+    "Офлайн-очередь текстовых сообщений с повторной отправкой без дубликатов.",
+    "Настройки конфиденциальности, заблокированные пользователи и активные сеансы.",
+    "Реакции, закреплённые сообщения, непрочитанные, синхронизируемые черновики и переходы к ответам."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.4.2/VibeFox-0.4.2.apk",
-  "sha256": "88fffa8a6ddc11ecf0e3f4848378ae66fa9beb4be14f93271d81c53e471803f8"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.5.0/VibeFox-0.5.0.apk",
+  "sha256": "bad90e127e4e6690544995383e142830e08b583f966d7d5cf7d68b00b7df0803"
 }
