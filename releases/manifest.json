@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.lanesoftware.vibefox",
+  "versionCode": 6,
+  "versionName": "0.3.0",
+  "changes": [
+    "Голосовые и видеозвонки, входящий вызов и управление микрофоном и камерой.",
+    "Верхний мини-плеер голосовых сообщений с прогрессом, паузой, перемоткой и скоростью."
+  ],
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.0/VibeFox-0.3.0.apk",
+  "sha256": "55245adf4c4466374fce3d9aba9e0fa035513476533e061a3b118e4a4e394e01"
+}
