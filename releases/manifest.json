@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 19,
-  "versionName": "0.7.0",
+  "versionCode": 20,
+  "versionName": "0.7.1",
   "changes": [
-    "Пользовательские боты: BotFather, команды, кнопки и управление токенами",
-    "Группы по приглашению или открытые, без обязательного выбора участников",
-    "Исчезающий разделитель непрочитанных и кадрирование аватарок"
+    "Отдельная адресная книга, добавление и удаление контактов из профиля",
+    "Глобальный поиск и приватность по сохранённым контактам"
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.0/VibeFox-0.7.0.apk",
-  "sha256": "cba16fedf3d64dae65f58f00a6121b44762b3e5666bd3b256e0a3a14caf261f8"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.1/VibeFox-0.7.1.apk",
+  "sha256": "be7dc6a26d03cc40739d3fa294841834436244041a9098b55c773bfaab9de912"
 }
