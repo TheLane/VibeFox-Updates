@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 17,
-  "versionName": "0.6.1",
+  "versionCode": 18,
+  "versionName": "0.6.2",
   "changes": [
-    "Подсказки стикеров из разных наборов при наборе сообщения, с русскими фразами и эмодзи.",
-    "Асинхронная загрузка видимых превью и постоянный ограниченный кэш на устройстве.",
-    "Сохранение других черновиков при отправке подсказанного стикера."
+    "Системный бот @Stickers: создание и управление собственными наборами стикеров.",
+    "Общий набор можно открыть по ссылке и добавить себе; доступом управляет создатель.",
+    "Поддержка ссылок на стикерпаки в приложении."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.6.1/VibeFox-0.6.1.apk",
-  "sha256": "e4b2db86574f175eae895e39f1d209ec9a66e3f0f854afabd6905b1928ce0bfc"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.6.2/VibeFox-0.6.2.apk",
+  "sha256": "1bf8e0330a0d247f462b13926c402c70246dda1ac6a1037631599ac2395a194a"
 }
