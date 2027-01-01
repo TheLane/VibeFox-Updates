@@ -1,12 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 20,
-  "versionName": "0.7.1",
+  "versionCode": 21,
+  "versionName": "0.7.2",
   "changes": [
-    "Отдельная адресная книга, добавление и удаление контактов из профиля",
-    "Глобальный поиск и приватность по сохранённым контактам"
+    "Исправлен вход с именем пользователя: можно вводить логин с @ или без него."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.1/VibeFox-0.7.1.apk",
-  "sha256": "be7dc6a26d03cc40739d3fa294841834436244041a9098b55c773bfaab9de912"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.2/VibeFox-0.7.2.apk",
+  "sha256": "51aadb1b0a9e924194e33bf79be0317b2ad2067ffcd38584c428f24eb9e445b5"
 }
