@@ -1,15 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 12,
-  "versionName": "0.4.0",
+  "versionCode": 13,
+  "versionName": "0.4.1",
   "changes": [
-    "Профили, аватары, статус онлайн, группы и управление участниками.",
-    "Фото, видео, галерея и видеокружки с предпросмотром.",
-    "Закрепление, архив, поиск и отключение уведомлений.",
-    "Кеш сообщений и медиа, инкрементальная синхронизация, 48 часов на правки.",
-    "История аудио- и видеозвонков."
+    "Исправлены поворот и пропорции предпросмотра видеокружков; увеличен круг записи."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.4.0/VibeFox-0.4.0.apk",
-  "sha256": "3d5dec856558ee361f4d5792d3f0219b537f1e793ab5be556c618f401b6546b3"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.4.1/VibeFox-0.4.1.apk",
+  "sha256": "e9213316ca87143bfe59244a7daddd8158da81b8c172e8157c6d1470f98b1503"
 }
