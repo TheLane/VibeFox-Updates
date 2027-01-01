@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 21,
-  "versionName": "0.7.2",
+  "versionCode": 22,
+  "versionName": "0.7.3",
   "changes": [
-    "Исправлен вход с именем пользователя: можно вводить логин с @ или без него."
+    "Единая панель ввода, корректное отображение сообщений над клавиатурой.",
+    "Панель стикеров растягивается, превью крупнее.",
+    "Контакты первыми при создании чата и добавлении участников. Исправлена кнопка Начать у ботов."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.2/VibeFox-0.7.2.apk",
-  "sha256": "51aadb1b0a9e924194e33bf79be0317b2ad2067ffcd38584c428f24eb9e445b5"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.7.3/VibeFox-0.7.3.apk",
+  "sha256": "5581fec8a02b2ddea891b7ad868fa8273371af5b10f6cbfc721950382eeec85c"
 }
