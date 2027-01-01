@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 8,
-  "versionName": "0.3.2",
+  "versionCode": 9,
+  "versionName": "0.3.3",
   "changes": [
-    "Номер версии в интерфейсе автоматически соответствует установленной сборке."
+    "Исправлен аварийный вылет WebRTC при установлении соединения.",
+    "Системный рингтон и вибрация входящего звонка."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.2/VibeFox-0.3.2.apk",
-  "sha256": "049b60f2fc7d18417441f1bc375b94cff62269f8a7bd1901a2dfce912fd0eb54"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.3/VibeFox-0.3.3.apk",
+  "sha256": "0d119f65849ed878a9328e7c858c2a55d77a548a6b062aa5893e36c6f58dd844"
 }
