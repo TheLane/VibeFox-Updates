@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "com.lanesoftware.vibefox",
-  "versionCode": 7,
-  "versionName": "0.3.1",
+  "versionCode": 8,
+  "versionName": "0.3.2",
   "changes": [
-    "Обновления из GitHub Releases; сохранение прежних настроек и данных."
+    "Номер версии в интерфейсе автоматически соответствует установленной сборке."
   ],
-  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.1/VibeFox-0.3.1.apk",
-  "sha256": "ecae56b2ca99fd9fe42a8a62b37251b33985af5ad74ea034b649ea0aa9de0a61"
+  "apkUrl": "https://github.com/TheLane/VibeFox-Updates/releases/download/v0.3.2/VibeFox-0.3.2.apk",
+  "sha256": "049b60f2fc7d18417441f1bc375b94cff62269f8a7bd1901a2dfce912fd0eb54"
 }
